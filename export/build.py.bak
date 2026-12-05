@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Rebuild Obsidian X vault folder from /workspace/projects x-notes. Idempotent: wipes and regenerates OUT."""
+import re, json, glob, os, shutil, sys
+SRC = "/workspace/projects"; OUT = "/workspace/projects/obsidian/export/X"
+HEAD = re.compile(r"^###\s+(.*?)\s+\(@([A-Za-z0-9_]+)\)\s+[—-]+\s+(\d{4}-\d{2}-\d{2})\s*$")
+ID = re.compile(r"x\.com/[^/\s]+/status/(\d+)")
+posts, skipped = {}, []
+
+def parse(path, topic=None, project=None):
+    lines = open(path, encoding="utf-8").read().split("\n"); i = 0
+    while i < len(lines):
+        m = HEAD.match(lines[i])
+        if not m:
+            if lines[i].startswith("### "): skipped.append((path, lines[i], "unparseable heading"))
+            i += 1; continue
+        name, handle, date = m.groups(); i += 1; meta = {}; quote = []
+        while i < len(lines) and not lines[i].startswith("#"):
+            l = lines[i]
+            mm = re.match(r"^- (\w[\w ]*):\s*(.*)$", l)
+            if mm and not quote: meta[mm.group(1).lower()] = mm.group(2).strip()
+            elif l.startswith(">"): quote.append(l[1:].lstrip(" ") if l.startswith("> ") else l[1:])
+            elif quote and l.strip() and not l.startswith(">"): pass
+            i += 1
+        url = meta.get("url", ""); idm = ID.search(url)
+        if not idm: skipped.append((path, f"{name} (@{handle}) {date}", "no status URL")); continue
+        pid = idm.group(1)
+        p = posts.setdefault(pid, dict(id=pid, author=name, handle=handle, date=date, url=url,
+                                        types=set(), topics=set(), projects=set(), gist="", text=""))
+        for t in re.split(r"[+,/ ]+", meta.get("type", "")):
+            if t in ("bookmark", "repost"): p["types"].add(t)
+        if len(meta.get("gist", "")) > len(p["gist"]): p["gist"] = meta["gist"]
+        txt = "\n".join(quote).strip()
+        if len(txt) > len(p["text"]): p["text"] = txt
+        if topic: p["topics"].add(topic)
+        if project: p["projects"].add(project)
+
+for f in sorted(glob.glob(f"{SRC}/x-notes/by-topic/*.md")):
+    parse(f, topic=os.path.basename(f)[:-3])
+for f in sorted(glob.glob(f"{SRC}/*/x-notes.md")):
+    proj = f.split("/")[-2]
+    if proj != "x-notes": parse(f, project=proj)
+
+def slug(s, n=6):
+    s = re.sub(r"https?://\S+|@\w+", "", s)
+    s = re.sub(r'[\\/:*?"<>|#^\[\]\n\r\t]', " ", s)
+    w = s.split(); out = " ".join(w[:n]) if len(w) > 1 else s.strip()
+    return out[:40].strip(" .") or "post"
+def safe(s): return re.sub(r'[\\/:*?"<>|#^\[\]]', "", s).strip(" .") or "unknown"
+def tt(t): return t.replace("&", "and").replace(" ", "-")
+def yq(s): return json.dumps(s, ensure_ascii=False)
+
+if os.path.isdir(OUT): shutil.rmtree(OUT)
+for d in ("Posts", "Topics", "Projects"): os.makedirs(f"{OUT}/{d}")
+names, used = {}, set()
+for p in sorted(posts.values(), key=lambda p: (p["date"], p["id"])):
+    base = safe(f"{p['date']} {p['handle']} {slug(p['gist'] or p['text'])}")
+    n = base if base.lower() not in used else f"{base} {p['id'][-6:]}"
+    used.add(n.lower()); names[p["id"]] = n
+    typ = "bookmark" if "bookmark" in p["types"] else ("repost" if p["types"] else "unknown")
+    tags = ["x"] + [f"x/{t}" for t in sorted(p["types"])] + [f"topic/{tt(t)}" for t in sorted(p["topics"])] + [f"project/{tt(x)}" for x in sorted(p["projects"])]
+    fm = ["---", f"author: {yq(p['author'])}", f"handle: {yq('@'+p['handle'])}", f"date: {p['date']}",
+          f"url: {p['url']}", f"id: {yq(p['id'])}", f"type: {typ}", f"types: [{', '.join(sorted(p['types']))}]",
+          "topics:" if p["topics"] else "topics: []"] + [f"  - {yq('[['+t+']]')}" for t in sorted(p["topics"])] + ["projects:" if p["projects"] else "projects: []"] + \
+         [f"  - {yq('[['+x+']]')}" for x in sorted(p["projects"])] + ["tags:"] + [f"  - {t}" for t in tags] + ["---", ""]
+    body = [f"# {p['author']} (@{p['handle']}) — {p['date']}", ""]
+    if p["gist"]: body += [f"**Gist:** {p['gist']}", ""]
+    if p["text"]: body += ["\n".join("> " + l if l else ">" for l in p["text"].split("\n")), ""]
+    body += [f"[Open on X]({p['url']})", ""]
+    links = [f"[[{t}]]" for t in sorted(p["topics"])] + [f"[[{x}]]" for x in sorted(p["projects"])]
+    if links: body += ["Related: " + " · ".join(links), ""]
+    open(f"{OUT}/Posts/{n}.md", "w", encoding="utf-8").write("\n".join(fm + body))
+
+def hub(kind, key):
+    ps = sorted([p for p in posts.values() if key in p[kind]], key=lambda p: p["date"], reverse=True)
+    lines = ["---", f"type: {kind[:-1]}-hub", "tags:", f"  - x/{kind[:-1]}", "---", "", f"# {key}", "",
+             f"{len(ps)} X posts.", ""]
+    lines += [f"- {p['date']} [[{names[p['id']]}|@{p['handle']}: {(p['gist'] or p['text'])[:80].replace(chr(10),' ').replace('|','/').replace(']','')}]]" for p in ps]
+    return ps, "\n".join(lines) + "\n"
+topics = sorted({t for p in posts.values() for t in p["topics"]})
+projects = sorted({x for p in posts.values() for x in p["projects"]})
+tc, pc = {}, {}
+for t in topics:
+    ps, s = hub("topics", t); tc[t] = len(ps); open(f"{OUT}/Topics/{t}.md", "w", encoding="utf-8").write(s)
+for x in projects:
+    ps, s = hub("projects", x); pc[x] = len(ps); open(f"{OUT}/Projects/{x}.md", "w", encoding="utf-8").write(s)
+
+idx = ["# X Index", "", f"{len(posts)} unique posts (deduplicated by status id). Regenerate with `python3 /workspace/projects/obsidian/export/build.py`.", "",
+       "## Topics", ""] + [f"- [[{t}]] ({tc[t]})" for t in sorted(topics, key=lambda t: -tc[t])] + \
+      ["", "## Projects", ""] + [f"- [[{x}]] ({pc[x]})" for x in sorted(projects, key=lambda x: -pc[x])] + \
+      ["", "## Latest 20", ""] + [f"- [[{names[p['id']]}]]" for p in sorted(posts.values(), key=lambda p: (p["date"], p["id"]), reverse=True)[:20]]
+open(f"{OUT}/X Index.md", "w", encoding="utf-8").write("\n".join(idx) + "\n")
+
+# JSON Canvas: index center, topic hubs in a ring, project hubs outer ring, edges topic->project by shared posts
+import math
+nodes = [dict(id="index", type="file", file="X/X Index.md", x=-200, y=-150, width=400, height=300, color="6")]
+edges = []
+for k, t in enumerate(topics):
+    a = 2 * math.pi * k / max(1, len(topics))
+    nodes.append(dict(id=f"t-{t}", type="file", file=f"X/Topics/{t}.md", x=int(900*math.cos(a))-150, y=int(700*math.sin(a))-100, width=300, height=200, color="4"))
+    edges.append(dict(id=f"e-i-{t}", fromNode="index", toNode=f"t-{t}", label=str(tc[t])))
+for k, x in enumerate(projects):
+    a = 2 * math.pi * k / max(1, len(projects)) + 0.15
+    nodes.append(dict(id=f"p-{x}", type="file", file=f"X/Projects/{x}.md", x=int(1700*math.cos(a))-125, y=int(1300*math.sin(a))-80, width=250, height=160, color="5"))
+for t in topics:
+    for x in projects:
+        n = sum(1 for p in posts.values() if t in p["topics"] and x in p["projects"])
+        if n: edges.append(dict(id=f"e-{t}-{x}", fromNode=f"t-{t}", toNode=f"p-{x}", label=str(n)))
+json.dump(dict(nodes=nodes, edges=edges), open(f"{OUT}/X.canvas", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+json.dump([dict(file=a, item=b, reason=c) for a, b, c in skipped], open(f"{OUT}/../skipped.json", "w"), ensure_ascii=False, indent=1)
+print(json.dumps(dict(posts=len(posts), topics=tc, projects=pc, skipped=len(skipped),
+      untopiced=sum(1 for p in posts.values() if not p["topics"]), noproject=sum(1 for p in posts.values() if not p["projects"])), ensure_ascii=False))

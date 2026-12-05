@@ -1,0 +1,790 @@
+{
+ "nodes": [
+  {
+   "id": "tier-1",
+   "type": "file",
+   "file": "X/Hierarchy/1 Christ (the Whole).md",
+   "x": -250,
+   "y": 0,
+   "width": 500,
+   "height": 240,
+   "color": "6"
+  },
+  {
+   "id": "tier-2",
+   "type": "file",
+   "file": "X/Hierarchy/2 Politics and History.md",
+   "x": -250,
+   "y": 700,
+   "width": 500,
+   "height": 240,
+   "color": "1"
+  },
+  {
+   "id": "tier-3",
+   "type": "file",
+   "file": "X/Hierarchy/3 Me and Others.md",
+   "x": -250,
+   "y": 1400,
+   "width": 500,
+   "height": 240,
+   "color": "3"
+  },
+  {
+   "id": "t-faith-and-religion",
+   "type": "file",
+   "file": "X/Topics/faith-and-religion.md",
+   "x": -160,
+   "y": 320,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "t-china-and-world",
+   "type": "file",
+   "file": "X/Topics/china-and-world.md",
+   "x": -640,
+   "y": 1020,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "t-fraud-and-scams",
+   "type": "file",
+   "file": "X/Topics/fraud-and-scams.md",
+   "x": -320,
+   "y": 1020,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "t-texas-senate-race",
+   "type": "file",
+   "file": "X/Topics/texas-senate-race.md",
+   "x": 0,
+   "y": 1020,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "t-us-politics",
+   "type": "file",
+   "file": "X/Topics/us-politics.md",
+   "x": 320,
+   "y": 1020,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "t-ai-video-and-creative",
+   "type": "file",
+   "file": "X/Topics/ai-video-and-creative.md",
+   "x": -960,
+   "y": 1720,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "t-bitcoin",
+   "type": "file",
+   "file": "X/Topics/bitcoin.md",
+   "x": -640,
+   "y": 1720,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "t-ecommerce-and-business-ideas",
+   "type": "file",
+   "file": "X/Topics/ecommerce-and-business-ideas.md",
+   "x": -320,
+   "y": 1720,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "t-grok-bot-and-agents",
+   "type": "file",
+   "file": "X/Topics/grok-bot-and-agents.md",
+   "x": 0,
+   "y": 1720,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "t-misc",
+   "type": "file",
+   "file": "X/Topics/misc.md",
+   "x": 320,
+   "y": 1720,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "t-robotics-and-hardware",
+   "type": "file",
+   "file": "X/Topics/robotics-and-hardware.md",
+   "x": 640,
+   "y": 1720,
+   "width": 300,
+   "height": 180,
+   "color": "4"
+  },
+  {
+   "id": "p-ai-adoption",
+   "type": "file",
+   "file": "X/Projects/ai-adoption.md",
+   "x": -2025,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-anime",
+   "type": "file",
+   "file": "X/Projects/anime.md",
+   "x": -1755,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-bitcoin",
+   "type": "file",
+   "file": "X/Projects/bitcoin.md",
+   "x": -1485,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-charlie-kirk-debates",
+   "type": "file",
+   "file": "X/Projects/charlie-kirk-debates.md",
+   "x": -1215,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-data-brokerage",
+   "type": "file",
+   "file": "X/Projects/data-brokerage.md",
+   "x": -945,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-ecommerce",
+   "type": "file",
+   "file": "X/Projects/ecommerce.md",
+   "x": -675,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-elder-scam",
+   "type": "file",
+   "file": "X/Projects/elder-scam.md",
+   "x": -405,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-fraud-investigation",
+   "type": "file",
+   "file": "X/Projects/fraud-investigation.md",
+   "x": -135,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-gpu-hosting",
+   "type": "file",
+   "file": "X/Projects/gpu-hosting.md",
+   "x": 135,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-hvac-marketing",
+   "type": "file",
+   "file": "X/Projects/hvac-marketing.md",
+   "x": 405,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-robotics",
+   "type": "file",
+   "file": "X/Projects/robotics.md",
+   "x": 675,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-spiral-ai-videos",
+   "type": "file",
+   "file": "X/Projects/spiral-ai-videos.md",
+   "x": 945,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-therapy-book",
+   "type": "file",
+   "file": "X/Projects/therapy-book.md",
+   "x": 1215,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-trump-posts-analysis",
+   "type": "file",
+   "file": "X/Projects/trump-posts-analysis.md",
+   "x": 1485,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "p-virginia-virtual-heritage",
+   "type": "file",
+   "file": "X/Projects/virginia-virtual-heritage.md",
+   "x": 1755,
+   "y": 2300,
+   "width": 250,
+   "height": 140,
+   "color": "5"
+  },
+  {
+   "id": "r-God-with-nature",
+   "type": "file",
+   "file": "X/Relationships/God-with-nature.md",
+   "x": 2200,
+   "y": 0,
+   "width": 320,
+   "height": 200,
+   "color": "2"
+  },
+  {
+   "id": "r-nature-with-man",
+   "type": "file",
+   "file": "X/Relationships/nature-with-man.md",
+   "x": 2200,
+   "y": 300,
+   "width": 320,
+   "height": 200,
+   "color": "2"
+  },
+  {
+   "id": "r-man-with-man",
+   "type": "file",
+   "file": "X/Relationships/man-with-man.md",
+   "x": 2200,
+   "y": 600,
+   "width": 320,
+   "height": 200,
+   "color": "2"
+  },
+  {
+   "id": "r-man-with-God",
+   "type": "file",
+   "file": "X/Relationships/man-with-God.md",
+   "x": 2200,
+   "y": 900,
+   "width": 320,
+   "height": 200,
+   "color": "2"
+  },
+  {
+   "id": "d-spirituality",
+   "type": "file",
+   "file": "X/Domains/spirituality.md",
+   "x": 2600,
+   "y": 0,
+   "width": 320,
+   "height": 200,
+   "color": "2"
+  },
+  {
+   "id": "d-work",
+   "type": "file",
+   "file": "X/Domains/work.md",
+   "x": 2600,
+   "y": 300,
+   "width": 320,
+   "height": 200,
+   "color": "2"
+  },
+  {
+   "id": "d-family",
+   "type": "file",
+   "file": "X/Domains/family.md",
+   "x": 2600,
+   "y": 600,
+   "width": 320,
+   "height": 200,
+   "color": "2"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e-tier-1-2",
+   "fromNode": "tier-1",
+   "fromSide": "bottom",
+   "toNode": "tier-2",
+   "toSide": "top",
+   "label": "150 posts"
+  },
+  {
+   "id": "e-tier-2-3",
+   "fromNode": "tier-2",
+   "fromSide": "bottom",
+   "toNode": "tier-3",
+   "toSide": "top",
+   "label": "264 posts"
+  },
+  {
+   "id": "e-tier1-faith-and-religion",
+   "fromNode": "tier-1",
+   "fromSide": "bottom",
+   "toNode": "t-faith-and-religion",
+   "toSide": "top",
+   "label": "18"
+  },
+  {
+   "id": "e-tier2-china-and-world",
+   "fromNode": "tier-2",
+   "fromSide": "bottom",
+   "toNode": "t-china-and-world",
+   "toSide": "top",
+   "label": "12"
+  },
+  {
+   "id": "e-tier2-fraud-and-scams",
+   "fromNode": "tier-2",
+   "fromSide": "bottom",
+   "toNode": "t-fraud-and-scams",
+   "toSide": "top",
+   "label": "18"
+  },
+  {
+   "id": "e-tier2-texas-senate-race",
+   "fromNode": "tier-2",
+   "fromSide": "bottom",
+   "toNode": "t-texas-senate-race",
+   "toSide": "top",
+   "label": "42"
+  },
+  {
+   "id": "e-tier2-us-politics",
+   "fromNode": "tier-2",
+   "fromSide": "bottom",
+   "toNode": "t-us-politics",
+   "toSide": "top",
+   "label": "61"
+  },
+  {
+   "id": "e-tier3-ai-video-and-creative",
+   "fromNode": "tier-3",
+   "fromSide": "bottom",
+   "toNode": "t-ai-video-and-creative",
+   "toSide": "top",
+   "label": "43"
+  },
+  {
+   "id": "e-tier3-bitcoin",
+   "fromNode": "tier-3",
+   "fromSide": "bottom",
+   "toNode": "t-bitcoin",
+   "toSide": "top",
+   "label": "36"
+  },
+  {
+   "id": "e-tier3-ecommerce-and-business-ideas",
+   "fromNode": "tier-3",
+   "fromSide": "bottom",
+   "toNode": "t-ecommerce-and-business-ideas",
+   "toSide": "top",
+   "label": "40"
+  },
+  {
+   "id": "e-tier3-grok-bot-and-agents",
+   "fromNode": "tier-3",
+   "fromSide": "bottom",
+   "toNode": "t-grok-bot-and-agents",
+   "toSide": "top",
+   "label": "90"
+  },
+  {
+   "id": "e-tier3-misc",
+   "fromNode": "tier-3",
+   "fromSide": "bottom",
+   "toNode": "t-misc",
+   "toSide": "top",
+   "label": "55"
+  },
+  {
+   "id": "e-tier3-robotics-and-hardware",
+   "fromNode": "tier-3",
+   "fromSide": "bottom",
+   "toNode": "t-robotics-and-hardware",
+   "toSide": "top",
+   "label": "16"
+  },
+  {
+   "id": "e-ai-video-and-creative-ai-adoption",
+   "fromNode": "t-ai-video-and-creative",
+   "fromSide": "bottom",
+   "toNode": "p-ai-adoption",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-ai-video-and-creative-anime",
+   "fromNode": "t-ai-video-and-creative",
+   "fromSide": "bottom",
+   "toNode": "p-anime",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-ai-video-and-creative-data-brokerage",
+   "fromNode": "t-ai-video-and-creative",
+   "fromSide": "bottom",
+   "toNode": "p-data-brokerage",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-ai-video-and-creative-ecommerce",
+   "fromNode": "t-ai-video-and-creative",
+   "fromSide": "bottom",
+   "toNode": "p-ecommerce",
+   "toSide": "top",
+   "label": "2"
+  },
+  {
+   "id": "e-ai-video-and-creative-spiral-ai-videos",
+   "fromNode": "t-ai-video-and-creative",
+   "fromSide": "bottom",
+   "toNode": "p-spiral-ai-videos",
+   "toSide": "top",
+   "label": "40"
+  },
+  {
+   "id": "e-ai-video-and-creative-virginia-virtual-heritage",
+   "fromNode": "t-ai-video-and-creative",
+   "fromSide": "bottom",
+   "toNode": "p-virginia-virtual-heritage",
+   "toSide": "top",
+   "label": "2"
+  },
+  {
+   "id": "e-bitcoin-bitcoin",
+   "fromNode": "t-bitcoin",
+   "fromSide": "bottom",
+   "toNode": "p-bitcoin",
+   "toSide": "top",
+   "label": "36"
+  },
+  {
+   "id": "e-bitcoin-fraud-investigation",
+   "fromNode": "t-bitcoin",
+   "fromSide": "bottom",
+   "toNode": "p-fraud-investigation",
+   "toSide": "top",
+   "label": "2"
+  },
+  {
+   "id": "e-china-and-world-ai-adoption",
+   "fromNode": "t-china-and-world",
+   "fromSide": "bottom",
+   "toNode": "p-ai-adoption",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-ecommerce-and-business-ideas-ai-adoption",
+   "fromNode": "t-ecommerce-and-business-ideas",
+   "fromSide": "bottom",
+   "toNode": "p-ai-adoption",
+   "toSide": "top",
+   "label": "2"
+  },
+  {
+   "id": "e-ecommerce-and-business-ideas-ecommerce",
+   "fromNode": "t-ecommerce-and-business-ideas",
+   "fromSide": "bottom",
+   "toNode": "p-ecommerce",
+   "toSide": "top",
+   "label": "32"
+  },
+  {
+   "id": "e-ecommerce-and-business-ideas-hvac-marketing",
+   "fromNode": "t-ecommerce-and-business-ideas",
+   "fromSide": "bottom",
+   "toNode": "p-hvac-marketing",
+   "toSide": "top",
+   "label": "5"
+  },
+  {
+   "id": "e-faith-and-religion-charlie-kirk-debates",
+   "fromNode": "t-faith-and-religion",
+   "fromSide": "bottom",
+   "toNode": "p-charlie-kirk-debates",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-faith-and-religion-ecommerce",
+   "fromNode": "t-faith-and-religion",
+   "fromSide": "bottom",
+   "toNode": "p-ecommerce",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-faith-and-religion-trump-posts-analysis",
+   "fromNode": "t-faith-and-religion",
+   "fromSide": "bottom",
+   "toNode": "p-trump-posts-analysis",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-fraud-and-scams-bitcoin",
+   "fromNode": "t-fraud-and-scams",
+   "fromSide": "bottom",
+   "toNode": "p-bitcoin",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-fraud-and-scams-elder-scam",
+   "fromNode": "t-fraud-and-scams",
+   "fromSide": "bottom",
+   "toNode": "p-elder-scam",
+   "toSide": "top",
+   "label": "6"
+  },
+  {
+   "id": "e-fraud-and-scams-fraud-investigation",
+   "fromNode": "t-fraud-and-scams",
+   "fromSide": "bottom",
+   "toNode": "p-fraud-investigation",
+   "toSide": "top",
+   "label": "16"
+  },
+  {
+   "id": "e-fraud-and-scams-gpu-hosting",
+   "fromNode": "t-fraud-and-scams",
+   "fromSide": "bottom",
+   "toNode": "p-gpu-hosting",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-fraud-and-scams-trump-posts-analysis",
+   "fromNode": "t-fraud-and-scams",
+   "fromSide": "bottom",
+   "toNode": "p-trump-posts-analysis",
+   "toSide": "top",
+   "label": "4"
+  },
+  {
+   "id": "e-grok-bot-and-agents-ai-adoption",
+   "fromNode": "t-grok-bot-and-agents",
+   "fromSide": "bottom",
+   "toNode": "p-ai-adoption",
+   "toSide": "top",
+   "label": "89"
+  },
+  {
+   "id": "e-grok-bot-and-agents-data-brokerage",
+   "fromNode": "t-grok-bot-and-agents",
+   "fromSide": "bottom",
+   "toNode": "p-data-brokerage",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-grok-bot-and-agents-elder-scam",
+   "fromNode": "t-grok-bot-and-agents",
+   "fromSide": "bottom",
+   "toNode": "p-elder-scam",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-misc-therapy-book",
+   "fromNode": "t-misc",
+   "fromSide": "bottom",
+   "toNode": "p-therapy-book",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-robotics-and-hardware-gpu-hosting",
+   "fromNode": "t-robotics-and-hardware",
+   "fromSide": "bottom",
+   "toNode": "p-gpu-hosting",
+   "toSide": "top",
+   "label": "4"
+  },
+  {
+   "id": "e-robotics-and-hardware-robotics",
+   "fromNode": "t-robotics-and-hardware",
+   "fromSide": "bottom",
+   "toNode": "p-robotics",
+   "toSide": "top",
+   "label": "14"
+  },
+  {
+   "id": "e-texas-senate-race-trump-posts-analysis",
+   "fromNode": "t-texas-senate-race",
+   "fromSide": "bottom",
+   "toNode": "p-trump-posts-analysis",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-us-politics-fraud-investigation",
+   "fromNode": "t-us-politics",
+   "fromSide": "bottom",
+   "toNode": "p-fraud-investigation",
+   "toSide": "top",
+   "label": "2"
+  },
+  {
+   "id": "e-us-politics-gpu-hosting",
+   "fromNode": "t-us-politics",
+   "fromSide": "bottom",
+   "toNode": "p-gpu-hosting",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-us-politics-trump-posts-analysis",
+   "fromNode": "t-us-politics",
+   "fromSide": "bottom",
+   "toNode": "p-trump-posts-analysis",
+   "toSide": "top",
+   "label": "9"
+  },
+  {
+   "id": "e-God-with-nature-1",
+   "fromNode": "tier-1",
+   "fromSide": "right",
+   "toNode": "r-God-with-nature",
+   "toSide": "left",
+   "label": "2"
+  },
+  {
+   "id": "e-God-with-nature-2",
+   "fromNode": "tier-2",
+   "fromSide": "right",
+   "toNode": "r-God-with-nature",
+   "toSide": "left",
+   "label": "1"
+  },
+  {
+   "id": "e-nature-with-man-1",
+   "fromNode": "tier-1",
+   "fromSide": "right",
+   "toNode": "r-nature-with-man",
+   "toSide": "left",
+   "label": "2"
+  },
+  {
+   "id": "e-nature-with-man-2",
+   "fromNode": "tier-2",
+   "fromSide": "right",
+   "toNode": "r-nature-with-man",
+   "toSide": "left",
+   "label": "33"
+  },
+  {
+   "id": "e-nature-with-man-3",
+   "fromNode": "tier-3",
+   "fromSide": "right",
+   "toNode": "r-nature-with-man",
+   "toSide": "left",
+   "label": "143"
+  },
+  {
+   "id": "e-man-with-man-1",
+   "fromNode": "tier-1",
+   "fromSide": "right",
+   "toNode": "r-man-with-man",
+   "toSide": "left",
+   "label": "8"
+  },
+  {
+   "id": "e-man-with-man-2",
+   "fromNode": "tier-2",
+   "fromSide": "right",
+   "toNode": "r-man-with-man",
+   "toSide": "left",
+   "label": "150"
+  },
+  {
+   "id": "e-man-with-man-3",
+   "fromNode": "tier-3",
+   "fromSide": "right",
+   "toNode": "r-man-with-man",
+   "toSide": "left",
+   "label": "263"
+  },
+  {
+   "id": "e-man-with-God-1",
+   "fromNode": "tier-1",
+   "fromSide": "right",
+   "toNode": "r-man-with-God",
+   "toSide": "left",
+   "label": "17"
+  },
+  {
+   "id": "e-man-with-God-2",
+   "fromNode": "tier-2",
+   "fromSide": "right",
+   "toNode": "r-man-with-God",
+   "toSide": "left",
+   "label": "3"
+  }
+ ]
+}

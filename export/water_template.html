@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>X Water Circles</title>
+<style>body{margin:0;background:#06121f;font-family:Georgia,serif;overflow:hidden}#t{position:fixed;top:10px;left:14px;color:#cfe8ff;font-size:15px}text{pointer-events:none;fill:#f2f8ff;text-anchor:middle;text-shadow:0 0 4px #036}</style>
+<div id="t">Click a circle to delve in · click outside to rise · click a post to open it in Obsidian</div>
+<script>/*D3*/</script><script>
+const data=/*DATA*/;const W=innerWidth,H=innerHeight,S=Math.min(W,H);
+const sexSmall=d=>d.data.d==='sexuality'?0.4:1;
+const root=d3.hierarchy(data).sum(d=>d.value||0).sort((a,b)=>b.value-a.value);
+d3.pack().size([S,S]).padding(d=>d.depth===0?18:6)(root);
+const col=d=>['#1b6fa8','#2a8fc4','#55b4dc','#9fdcf0'][Math.min(d.depth,3)];
+const svg=d3.select('body').append('svg').attr('viewBox',[-W/2,-H/2,W,H]).attr('width',W).attr('height',H).on('click',e=>zoom(e,root));
+const defs=svg.append('defs'),g0=defs.append('radialGradient').attr('id','water');
+g0.append('stop').attr('offset','0%').attr('stop-color','#3fa9e0');g0.append('stop').attr('offset','100%').attr('stop-color','#063b66');
+const node=svg.append('g').selectAll('circle').data(root.descendants()).join('circle')
+ .attr('fill',d=>d.depth===0?'url(#water)':col(d)).attr('fill-opacity',d=>d.depth===0?1:0.55*sexSmall(d)+0.2)
+ .attr('stroke',d=>d.children?'#bfe6ff':null).attr('stroke-opacity',.5)
+ .style('cursor','pointer').on('click',(e,d)=>{e.stopPropagation(); if(!d.children&&d.data.uri) location.href=d.data.uri; else if(focus!==d) zoom(e,d);});
+node.append('title').text(d=>d.data.name+(d.children?` (${d.leaves().length})`:''));
+const label=svg.append('g').selectAll('text').data(root.descendants()).join('text')
+ .style('font-size',d=>d.depth===0?'26px':d.depth===1?'20px':d.depth===2?'15px':'11px')
+ .style('display',d=>d.parent===root?'inline':'none').text(d=>d.data.name.length>40&&!d.children?d.data.name.slice(0,40)+'…':d.data.name);
+let focus=root,view;zoomTo([root.x,root.y,root.r*2]);
+function zoomTo(v){const k=S/v[2];view=v;label.attr('transform',d=>`translate(${(d.x-v[0])*k},${(d.y-v[1])*k-(d.children?d.r*k*0.82:0)})`);node.attr('transform',d=>`translate(${(d.x-v[0])*k},${(d.y-v[1])*k})`).attr('r',d=>d.r*k);}
+function zoom(e,d){focus=d;const t=svg.transition().duration(e.altKey?7500:850).tween('zoom',()=>{const i=d3.interpolateZoom(view,[focus.x,focus.y,focus.r*2]);return t=>zoomTo(i(t));});
+ label.filter(function(d){return d.parent===focus||this.style.display==='inline'}).transition(t).style('fill-opacity',d=>d.parent===focus?1:0).on('start',function(d){if(d.parent===focus)this.style.display='inline'}).on('end',function(d){if(d.parent!==focus)this.style.display='none'});}
+</script>

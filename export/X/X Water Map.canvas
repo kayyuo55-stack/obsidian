@@ -1,0 +1,480 @@
+{
+ "nodes": [
+  {
+   "id": "g-water",
+   "type": "group",
+   "label": "Layer 0 · Christ (the Whole)",
+   "x": -1900,
+   "y": -1500,
+   "width": 3800,
+   "height": 3400,
+   "color": "#1f6fb2"
+  },
+  {
+   "id": "water",
+   "type": "file",
+   "file": "X/Assets/christ-water.svg",
+   "x": -400,
+   "y": -1380,
+   "width": 800,
+   "height": 800
+  },
+  {
+   "id": "christ-hub",
+   "type": "file",
+   "file": "X/Hierarchy/1 Christ (the Whole).md",
+   "x": -260,
+   "y": -560,
+   "width": 520,
+   "height": 200,
+   "color": "#1f6fb2"
+  },
+  {
+   "id": "water-text",
+   "type": "text",
+   "text": "# Christ (the Whole)\n\nThe body of water everything sits in. Delve in → four relationships → domains.\n\n[[1 Christ (the Whole)]] · 431 posts",
+   "x": 460,
+   "y": -1300,
+   "width": 420,
+   "height": 260,
+   "color": "#1f6fb2"
+  },
+  {
+   "id": "g-God-with-nature",
+   "type": "group",
+   "label": "Layer 1 · God-with-nature (3)",
+   "x": -1740,
+   "y": -260,
+   "width": 840,
+   "height": 2060,
+   "color": "#2e8b57"
+  },
+  {
+   "id": "r-God-with-nature",
+   "type": "file",
+   "file": "X/Relationships/God-with-nature.md",
+   "x": -1700,
+   "y": -200,
+   "width": 760,
+   "height": 320,
+   "color": "#2e8b57"
+  },
+  {
+   "id": "rc-God-with-nature",
+   "type": "text",
+   "text": "**God-with-nature** · 3 posts",
+   "x": -1700,
+   "y": 140,
+   "width": 760,
+   "height": 70,
+   "color": "#2e8b57"
+  },
+  {
+   "id": "g2-God-with-nature",
+   "type": "group",
+   "label": "Layer 2 · domains",
+   "x": -1720,
+   "y": 260,
+   "width": 800,
+   "height": 1500,
+   "color": "#2e8b57"
+  },
+  {
+   "id": "c-God-with-nature-work",
+   "type": "file",
+   "file": "X/Layers/God-with-nature - work.md",
+   "x": -1680,
+   "y": 310,
+   "width": 720,
+   "height": 300,
+   "color": "4"
+  },
+  {
+   "id": "c-God-with-nature-spirituality",
+   "type": "file",
+   "file": "X/Layers/God-with-nature - spirituality.md",
+   "x": -1680,
+   "y": 650,
+   "width": 720,
+   "height": 300,
+   "color": "6"
+  },
+  {
+   "id": "g-nature-with-man",
+   "type": "group",
+   "label": "Layer 1 · nature-with-man (178)",
+   "x": -830,
+   "y": -260,
+   "width": 840,
+   "height": 2060,
+   "color": "#c8862a"
+  },
+  {
+   "id": "r-nature-with-man",
+   "type": "file",
+   "file": "X/Relationships/nature-with-man.md",
+   "x": -790,
+   "y": -200,
+   "width": 760,
+   "height": 320,
+   "color": "#c8862a"
+  },
+  {
+   "id": "rc-nature-with-man",
+   "type": "text",
+   "text": "**nature-with-man** · 178 posts",
+   "x": -790,
+   "y": 140,
+   "width": 760,
+   "height": 70,
+   "color": "#c8862a"
+  },
+  {
+   "id": "g2-nature-with-man",
+   "type": "group",
+   "label": "Layer 2 · domains",
+   "x": -810,
+   "y": 260,
+   "width": 800,
+   "height": 1500,
+   "color": "#c8862a"
+  },
+  {
+   "id": "c-nature-with-man-work",
+   "type": "file",
+   "file": "X/Layers/nature-with-man - work.md",
+   "x": -770,
+   "y": 310,
+   "width": 720,
+   "height": 300,
+   "color": "4"
+  },
+  {
+   "id": "c-nature-with-man-family",
+   "type": "file",
+   "file": "X/Layers/nature-with-man - family.md",
+   "x": -770,
+   "y": 650,
+   "width": 720,
+   "height": 300,
+   "color": "3"
+  },
+  {
+   "id": "c-nature-with-man-spirituality",
+   "type": "file",
+   "file": "X/Layers/nature-with-man - spirituality.md",
+   "x": -770,
+   "y": 990,
+   "width": 720,
+   "height": 300,
+   "color": "6"
+  },
+  {
+   "id": "g-man-with-man",
+   "type": "group",
+   "label": "Layer 1 · man-with-man (421)",
+   "x": 80,
+   "y": -260,
+   "width": 840,
+   "height": 2060,
+   "color": "#c0392b"
+  },
+  {
+   "id": "r-man-with-man",
+   "type": "file",
+   "file": "X/Relationships/man-with-man.md",
+   "x": 120,
+   "y": -200,
+   "width": 760,
+   "height": 320,
+   "color": "#c0392b"
+  },
+  {
+   "id": "rc-man-with-man",
+   "type": "text",
+   "text": "**man-with-man** · 421 posts",
+   "x": 120,
+   "y": 140,
+   "width": 760,
+   "height": 70,
+   "color": "#c0392b"
+  },
+  {
+   "id": "g2-man-with-man",
+   "type": "group",
+   "label": "Layer 2 · domains",
+   "x": 100,
+   "y": 260,
+   "width": 800,
+   "height": 1500,
+   "color": "#c0392b"
+  },
+  {
+   "id": "c-man-with-man-work",
+   "type": "file",
+   "file": "X/Layers/man-with-man - work.md",
+   "x": 140,
+   "y": 310,
+   "width": 720,
+   "height": 300,
+   "color": "4"
+  },
+  {
+   "id": "c-man-with-man-family",
+   "type": "file",
+   "file": "X/Layers/man-with-man - family.md",
+   "x": 140,
+   "y": 650,
+   "width": 720,
+   "height": 300,
+   "color": "3"
+  },
+  {
+   "id": "c-man-with-man-spirituality",
+   "type": "file",
+   "file": "X/Layers/man-with-man - spirituality.md",
+   "x": 140,
+   "y": 990,
+   "width": 720,
+   "height": 300,
+   "color": "6"
+  },
+  {
+   "id": "c-man-with-man-sexuality",
+   "type": "file",
+   "file": "X/Layers/man-with-man - sexuality.md",
+   "x": 260,
+   "y": 1330,
+   "width": 480,
+   "height": 140
+  },
+  {
+   "id": "g-man-with-God",
+   "type": "group",
+   "label": "Layer 1 · man-with-God (20)",
+   "x": 990,
+   "y": -260,
+   "width": 840,
+   "height": 2060,
+   "color": "#7d3cbf"
+  },
+  {
+   "id": "r-man-with-God",
+   "type": "file",
+   "file": "X/Relationships/man-with-God.md",
+   "x": 1030,
+   "y": -200,
+   "width": 760,
+   "height": 320,
+   "color": "#7d3cbf"
+  },
+  {
+   "id": "rc-man-with-God",
+   "type": "text",
+   "text": "**man-with-God** · 20 posts",
+   "x": 1030,
+   "y": 140,
+   "width": 760,
+   "height": 70,
+   "color": "#7d3cbf"
+  },
+  {
+   "id": "g2-man-with-God",
+   "type": "group",
+   "label": "Layer 2 · domains",
+   "x": 1010,
+   "y": 260,
+   "width": 800,
+   "height": 1500,
+   "color": "#7d3cbf"
+  },
+  {
+   "id": "c-man-with-God-work",
+   "type": "file",
+   "file": "X/Layers/man-with-God - work.md",
+   "x": 1050,
+   "y": 310,
+   "width": 720,
+   "height": 300,
+   "color": "4"
+  },
+  {
+   "id": "c-man-with-God-family",
+   "type": "file",
+   "file": "X/Layers/man-with-God - family.md",
+   "x": 1050,
+   "y": 650,
+   "width": 720,
+   "height": 300,
+   "color": "3"
+  },
+  {
+   "id": "c-man-with-God-spirituality",
+   "type": "file",
+   "file": "X/Layers/man-with-God - spirituality.md",
+   "x": 1050,
+   "y": 990,
+   "width": 720,
+   "height": 300,
+   "color": "6"
+  },
+  {
+   "id": "c-man-with-God-sexuality",
+   "type": "file",
+   "file": "X/Layers/man-with-God - sexuality.md",
+   "x": 1170,
+   "y": 1330,
+   "width": 480,
+   "height": 140
+  }
+ ],
+ "edges": [
+  {
+   "id": "e-water-hub",
+   "fromNode": "water",
+   "fromSide": "bottom",
+   "toNode": "christ-hub",
+   "toSide": "top"
+  },
+  {
+   "id": "e-hub-God-with-nature",
+   "fromNode": "christ-hub",
+   "fromSide": "bottom",
+   "toNode": "r-God-with-nature",
+   "toSide": "top",
+   "label": "3",
+   "color": "#2e8b57"
+  },
+  {
+   "id": "e-God-with-nature-work",
+   "fromNode": "r-God-with-nature",
+   "fromSide": "bottom",
+   "toNode": "c-God-with-nature-work",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-God-with-nature-spirituality",
+   "fromNode": "r-God-with-nature",
+   "fromSide": "bottom",
+   "toNode": "c-God-with-nature-spirituality",
+   "toSide": "top",
+   "label": "3"
+  },
+  {
+   "id": "e-hub-nature-with-man",
+   "fromNode": "christ-hub",
+   "fromSide": "bottom",
+   "toNode": "r-nature-with-man",
+   "toSide": "top",
+   "label": "178",
+   "color": "#c8862a"
+  },
+  {
+   "id": "e-nature-with-man-work",
+   "fromNode": "r-nature-with-man",
+   "fromSide": "bottom",
+   "toNode": "c-nature-with-man-work",
+   "toSide": "top",
+   "label": "165"
+  },
+  {
+   "id": "e-nature-with-man-family",
+   "fromNode": "r-nature-with-man",
+   "fromSide": "bottom",
+   "toNode": "c-nature-with-man-family",
+   "toSide": "top",
+   "label": "6"
+  },
+  {
+   "id": "e-nature-with-man-spirituality",
+   "fromNode": "r-nature-with-man",
+   "fromSide": "bottom",
+   "toNode": "c-nature-with-man-spirituality",
+   "toSide": "top",
+   "label": "5"
+  },
+  {
+   "id": "e-hub-man-with-man",
+   "fromNode": "christ-hub",
+   "fromSide": "bottom",
+   "toNode": "r-man-with-man",
+   "toSide": "top",
+   "label": "421",
+   "color": "#c0392b"
+  },
+  {
+   "id": "e-man-with-man-work",
+   "fromNode": "r-man-with-man",
+   "fromSide": "bottom",
+   "toNode": "c-man-with-man-work",
+   "toSide": "top",
+   "label": "259"
+  },
+  {
+   "id": "e-man-with-man-family",
+   "fromNode": "r-man-with-man",
+   "fromSide": "bottom",
+   "toNode": "c-man-with-man-family",
+   "toSide": "top",
+   "label": "18"
+  },
+  {
+   "id": "e-man-with-man-spirituality",
+   "fromNode": "r-man-with-man",
+   "fromSide": "bottom",
+   "toNode": "c-man-with-man-spirituality",
+   "toSide": "top",
+   "label": "11"
+  },
+  {
+   "id": "e-man-with-man-sexuality",
+   "fromNode": "r-man-with-man",
+   "fromSide": "bottom",
+   "toNode": "c-man-with-man-sexuality",
+   "toSide": "top",
+   "label": "3"
+  },
+  {
+   "id": "e-hub-man-with-God",
+   "fromNode": "christ-hub",
+   "fromSide": "bottom",
+   "toNode": "r-man-with-God",
+   "toSide": "top",
+   "label": "20",
+   "color": "#7d3cbf"
+  },
+  {
+   "id": "e-man-with-God-work",
+   "fromNode": "r-man-with-God",
+   "fromSide": "bottom",
+   "toNode": "c-man-with-God-work",
+   "toSide": "top",
+   "label": "5"
+  },
+  {
+   "id": "e-man-with-God-family",
+   "fromNode": "r-man-with-God",
+   "fromSide": "bottom",
+   "toNode": "c-man-with-God-family",
+   "toSide": "top",
+   "label": "1"
+  },
+  {
+   "id": "e-man-with-God-spirituality",
+   "fromNode": "r-man-with-God",
+   "fromSide": "bottom",
+   "toNode": "c-man-with-God-spirituality",
+   "toSide": "top",
+   "label": "20"
+  },
+  {
+   "id": "e-man-with-God-sexuality",
+   "fromNode": "r-man-with-God",
+   "fromSide": "bottom",
+   "toNode": "c-man-with-God-sexuality",
+   "toSide": "top",
+   "label": "1"
+  }
+ ]
+}

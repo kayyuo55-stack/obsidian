@@ -1,0 +1,3 @@
+.wc-root{background:#06121f;width:100%;height:100%;position:relative;overflow:hidden}
+.wc-root svg{display:block}.wc-root text{pointer-events:none;fill:#f2f8ff;text-anchor:middle;font-family:Georgia,serif;paint-order:stroke;stroke:#03314f;stroke-width:3px}
+.wc-hint{position:absolute;top:8px;left:12px;color:#cfe8ff;font-size:12px}
